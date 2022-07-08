@@ -1,0 +1,23 @@
+block breaker
+7/8/2022
+
+overview:
+there is a ball that should hits all the bricks to win
+bricks have numbers , with every hit it decreses  . on  number 0 it will be destroyed
+player is a brick that moves to left and right by pressing "a" and "d"
+
+goal:
+destroy all the bricks
+dont miss the ball
+
+faz1:
+making the game board
+make objects(the ball , player, bricks)
+add components and set up moves
+
+faz2:
+programming rules
+
+faz3:
+set levels
+design the game and menu
